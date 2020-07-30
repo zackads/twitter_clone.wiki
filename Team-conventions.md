@@ -1,0 +1,1 @@
+* Pull requests must be reviewed by whole team before merging.
